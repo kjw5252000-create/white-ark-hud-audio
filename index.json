@@ -3,8 +3,8 @@
     "png": "s.png",
     "magic": "WAS1",
     "w": 512,
-    "h": 116,
-    "bytes": 153377,
+    "h": 115,
+    "bytes": 150067,
     "clips": 40,
     "groups": [
       "alarm",
@@ -31,206 +31,206 @@
     "f": {
       "alarm_1": [
         0,
-        4796
+        4580
       ],
       "alarm_2": [
-        4796,
-        4796
+        4580,
+        4148
       ],
       "chime_1": [
-        9592,
-        6740
+        8728,
+        5876
       ],
       "chime_2": [
-        16332,
-        6092
+        14604,
+        5876
       ],
       "choice_1": [
-        22424,
-        3068
+        20480,
+        3932
       ],
       "choice_2": [
-        25492,
-        2852
+        24412,
+        4148
       ],
       "click_1": [
-        28344,
-        3284
+        28560,
+        2636
       ],
       "click_2": [
-        31628,
-        1988
+        31196,
+        3068
       ],
       "cool_1": [
-        33616,
+        34264,
         5012
       ],
       "cool_2": [
-        38628,
-        5444
+        39276,
+        4796
       ],
       "dial_1": [
         44072,
-        3716
-      ],
-      "dial_2": [
-        47788,
         3284
       ],
+      "dial_2": [
+        47356,
+        2636
+      ],
       "emp_1": [
-        51072,
+        49992,
         5660
       ],
       "emp_2": [
-        56732,
-        5444
+        55652,
+        5228
       ],
       "film_1": [
-        62176,
-        6956
+        60880,
+        6092
       ],
       "film_2": [
-        69132,
-        6956
+        66972,
+        5012
       ],
       "forge_1": [
-        76088,
-        3068
-      ],
-      "forge_2": [
-        79156,
-        3284
-      ],
-      "heart_1": [
-        82440,
-        5876
-      ],
-      "heart_2": [
-        88316,
-        5444
-      ],
-      "hit_1": [
-        93760,
+        71984,
         3716
       ],
+      "forge_2": [
+        75700,
+        4364
+      ],
+      "heart_1": [
+        80064,
+        5444
+      ],
+      "heart_2": [
+        85508,
+        5660
+      ],
+      "hit_1": [
+        91168,
+        4796
+      ],
       "hit_2": [
-        97476,
+        95964,
         4580
       ],
       "overheat_1": [
-        102056,
-        6092
+        100544,
+        5876
       ],
       "overheat_2": [
-        108148,
+        106420,
         6092
       ],
       "select_1": [
-        114240,
-        1556
+        112512,
+        3284
       ],
       "select_2": [
         115796,
-        1772
+        3284
       ],
       "shot_1": [
-        117568,
-        4148
-      ],
-      "shot_2": [
-        121716,
+        119080,
         5012
       ],
+      "shot_2": [
+        124092,
+        2420
+      ],
       "snow_1": [
-        126728,
+        126512,
         4580
       ],
       "snow_2": [
-        131308,
-        4580
+        131092,
+        4364
       ],
       "stamp_1": [
-        135888,
-        3716
+        135456,
+        2204
       ],
       "stamp_2": [
-        139604,
-        3500
+        137660,
+        4580
       ],
       "wood_crash_1": [
-        143104,
-        7172
+        142240,
+        5876
       ],
       "wood_crash_2": [
-        150276,
-        7172
+        148116,
+        5876
       ],
       "wood_hover_1": [
-        157448,
+        153992,
         1556
       ],
       "wood_hover_2": [
-        159004,
-        1988
+        155548,
+        1340
       ],
       "wood_ok_1": [
-        160992,
-        2852
+        156888,
+        3716
       ],
       "wood_ok_2": [
-        163844,
-        4364
+        160604,
+        3284
       ],
       "wood_sp_1": [
-        168208,
-        4580
+        163888,
+        5444
       ],
       "wood_sp_2": [
-        172788,
-        4148
+        169332,
+        5012
       ]
     },
     "sha256": {
-      "alarm_1": "6db73253d3aaff5997e5514420f0552cc784b6302746188ebc480ebb86ea2cc4",
-      "alarm_2": "0f16452fc7fbd3028b4d8f4ef85a90c2ffb0669fa18c64d9c158e0cc2ed240e4",
-      "chime_1": "08324a57e49b24ef056feed52a18f8d304f56199cbb01f3f03bc361f67727738",
-      "chime_2": "754b0ab15e41b07de54616faf795bb573293f4532820810d520172c847bf9202",
-      "choice_1": "fab679caf1ab92ab2999e40ccf47078a7348f73511804787a02cb31fe22c44c6",
-      "choice_2": "6c4ef6a0484c24cd288ce88b66ef2cb4e8535e4b4bedb88ec9fc4d3fec297dc4",
-      "click_1": "ff5d52319e6927027ddd31d3471fe63373769a3a8d13b53e41b1151cf62394a7",
-      "click_2": "00fc3bda1716d4c5f7870de52485a921fc96cd4ea42137faafeefa34e95e8a28",
-      "cool_1": "f4c0c2c07e634c8d912bf9c566190c95174cfac1c7c5fd55a74201542b7eafa5",
-      "cool_2": "bdf911efb37225fe6db6030fa2140486f9ec80637d0afab67b795b585cfa2cca",
-      "dial_1": "1298363db753bf77d8c7f7b74aab072356b8663a98a582ac922f78697df82550",
-      "dial_2": "2d685528a2061a73f89e51c65c46cbfdf3764879447bee95c27bbc5a642803a6",
-      "emp_1": "4879d5337b2c9499724c831bff697ec2d20578f2bfbc14f471ccb223ba9c59ad",
-      "emp_2": "7f6c47a848479ec7fb600a3a1dfcf64be6773030e0441fb37651936aca37b987",
-      "film_1": "6f370987ab4464fd7a4f6e674e3c6957a68565e96e9d29aae0804806bb30ee09",
-      "film_2": "4bb27b973b8b02e2cfccbef76245eac9fb088eea2472fae49927c2c65de0c4c7",
-      "forge_1": "22f80ee1343a683b9105ab230af9f1bdf727ac971e3e055e34e510e59b2f128f",
-      "forge_2": "2bb639f9553d34ab84fda0c72d266b93370de1c8e88d2d2f17b60ff24c7f11e4",
-      "heart_1": "f952f01c4444ae0c6d99b844300308a0157edb4240f5f7f2e331e2d67a63bf9e",
-      "heart_2": "e53122223d25c44aacaeb834a4e5d63d312f26eae4637a84b1b57f6576598653",
-      "hit_1": "a1efe21a7fbcc7187d90fa57aab43f185a1c336bcc3daf609bd7a5144d7babb0",
-      "hit_2": "7b0baa92c7edf1ab66f97b2e38013b481e20f0938d118d6888c5a8f689b1bff2",
-      "overheat_1": "be2c44200ba9bd8c51078bca395c2e8e205e1bd4101b095da30dd728f32911d2",
-      "overheat_2": "b8624a052c5f27313356f5f6f6f982bc9e30cdf86b42e571321499b785575130",
-      "select_1": "7bb69833344faa15ee962f13da26b0dd844e2d21ff6585b53e082e225a3bdfb1",
-      "select_2": "2f14c72cc957204359bf0b216e486e09d68346da4723ca555f5bc65516ebdd3b",
-      "shot_1": "63f1d8737d773a4607803a802ea4e14d2b4105bf0ebddb301e55735b5d332ef0",
-      "shot_2": "deb40af9c147a229f431c37d856b9d4f04295378c4ae9dc571e3427be2a0823d",
-      "snow_1": "92b0a805a2f29760cecff8cc7db3b5c9572d8cf87ead0ba8e513d143f63b0a2b",
-      "snow_2": "ab6703157e691973ea60fedaa2d456d0d02cb339790514adb6f428b0bcb95a8c",
-      "stamp_1": "68201165944c17d6d343ccfd496e38ba68f43f27ded52501a20ce80e60c96daa",
-      "stamp_2": "5d853e52f9a5d0f9151086ad3cae8003c5425d837b87e19521e56b73226d9f97",
-      "wood_crash_1": "d5fb81bda252f8bf1131839f17a3efbf48cc23d95f7864cdf0ad39de14921b13",
-      "wood_crash_2": "cdc5298266a873a83deb562812995642e3ce455ca047fcbf8653a25d67461a3b",
-      "wood_hover_1": "931a69a98d060cc7c4a42609a6ce4f9e2e125225936291945f2ba56a4e23113c",
-      "wood_hover_2": "91178d9b47ccc340c5b767e06dd664968fff094f39d2de5617235bb05d7347c5",
-      "wood_ok_1": "59ea9abecd77f4b3b8d7519ccb54011d27c83823facd6ae22b77a729140d8f55",
-      "wood_ok_2": "fecdd8fcf207821bdddbb72ced6b6bdcf77376d3c98e4da44fbd3db1bb46eebe",
-      "wood_sp_1": "7fd43838381a3b2330ed201dd7b34a3a827e8f9a9b4a9a2764ee545de3ccde37",
-      "wood_sp_2": "b48b410403b4a45e123789f96c32691b8224369541347fb0b777ceda81e2356c"
+      "alarm_1": "1898ff9ca579fcefa414e677dfeedad1f77ff033a771fca0fcbcd0cb9313289e",
+      "alarm_2": "de46a222ee8dd96452b28e602e993fb3e21fe4bcae673d3ffbc1477cbf4471d3",
+      "chime_1": "6509871e1340cc917711015c3ff42d3d85548f2008490929d81cff912d47b183",
+      "chime_2": "214398560b1505963ea142e4fe9253baeeff983255819645dea2fdcc4ca610ec",
+      "choice_1": "56f6aeec35c98a60e419481567399a26cc5387feb5c11d3f1a493400a22d11f1",
+      "choice_2": "6c75aa5de0ff5ebb1519efcd5a07f9678e105f889488e704ae49a46815054e54",
+      "click_1": "591d4164ca595eb31ef7727a08992833312d7b9fa603d0459713bbf7336ccf53",
+      "click_2": "cf3216f9b3515632ba4860bad5a851e03eec7f471de6ae27b989ac0e3831d915",
+      "cool_1": "ac412f2168c4d2dbac723bf92c5d44888d864d3e0fc1c785ad139cd97ff076af",
+      "cool_2": "78cff638ce41ebe3591730c2ef14000c8ab68157d6d619b5f53cb052d5b6b84c",
+      "dial_1": "bbf854c43a67797cc5e67385bd0b2d96d111bd8578fdc08f1a613157c3722ead",
+      "dial_2": "779267fc0145713570493bf2733c53f4d926445d33c904cb733c2ec87c95f6bb",
+      "emp_1": "eefd17cf1ee8ccf7e1458b6cc55639414649bfc58ccbdfd8ad2b4ba8254231af",
+      "emp_2": "edb7abd0231ab448c165673205bf814fcbdd77e07c51feec312ee8430a27ffa5",
+      "film_1": "5639bde749ea661b6cf9c8e1572651ef0cc144290a55ec4f322f76cff47f9ead",
+      "film_2": "3dbf040b7b4f09bf4edaa135e899458358716196e219f341782c3200ff202cfb",
+      "forge_1": "834be9e5b1f8d984ae40fcdd6c26b79539f2abf462e9295485911086d51d9f3e",
+      "forge_2": "e2764c22a2a02a7126c379dbb060379901cb6b84f7e4b71cba108ed5fd6a2373",
+      "heart_1": "9417a74ce0489f2e112f5ff3437adfdd7d6c4a23a7eedaccf258649bf7b079f5",
+      "heart_2": "bfc3e33538acd38807c4777468a552270df270c128661dcf4e95adc60f6e31b9",
+      "hit_1": "c72dc67ebf58f40bca5930ccb754e353912caf7cc02aad26576dda0169caa6d3",
+      "hit_2": "3f041fffd2762df813e9a7a773554bd06d203259bf51ef0dde5f773de9831846",
+      "overheat_1": "ac2e4302b4266d02160be39d92ca4d5ac92b9866bbdabfcabe1d36e2412601fb",
+      "overheat_2": "05529e8f29543f39ff8d1c81d40739161b296c91c64d7802c6081fb17bf32bbb",
+      "select_1": "a94f73d52fb8d2494c094267e103cb8c9c84eeb0f2833ec0ef3c930d566c9fe3",
+      "select_2": "0f8569719d7daea56836279a514e1ee233a5d13b51e47abd4126f3c2e08b0d52",
+      "shot_1": "95fafd3681a78a2cda8212a0c273949c99f3e0da0ad670a78d3da5ecdaad45d7",
+      "shot_2": "1af2f9f5cf2ad6ebbe811efeeab5f9f62c17d034465d8d6db4a5be621963cfb4",
+      "snow_1": "189306eb26f84941a485439d874d9d855b74555c4902585b4f89dc056723dcd6",
+      "snow_2": "9eafebea15d306bac32fdd461f7740b55293d42657fbd55cf98d5037e6838e90",
+      "stamp_1": "9c257ee75c7c8028f659b501ea4fcd16ae9213ec0e6699a2349a5401892c514e",
+      "stamp_2": "1eafa73fef370d6e324d6a376a727b83752cacfbb0b18208108d2c179aa91e83",
+      "wood_crash_1": "069a88179d960fdfc4e60b01729e4da06b4754a88bb26d2d776ed290dff30fc4",
+      "wood_crash_2": "098af99cb8cbec5f4200ad90068dafbcc19a11be3d5d219be41d1d89559dcd7c",
+      "wood_hover_1": "5e94f9afac2ca3179d20bc700f184caf8c998bfcdfc2bc95de91abbe51f75fd0",
+      "wood_hover_2": "65ea3b8c032a7e3705a423b0d0d03bab7a248cefd1f1dc6ee87b6be32f557ae1",
+      "wood_ok_1": "e2c7d27813d47c6dee86c2cf1ae41f7e6cb84bb242550995c62920d833affe0a",
+      "wood_ok_2": "dcc4952ff37dca4392ab07b476564c7797bbac816820d85bc7c1b9101f9916be",
+      "wood_sp_1": "4053aae54fd2a5fdbd106746c22bcd6646c1a611e954d1fd5c4d3c833225a2cf",
+      "wood_sp_2": "5ffd8cd19a42719edb7f68c880af182405c05265c844a534d1b1a7044ddc0616"
     }
   },
   "bgm": {
