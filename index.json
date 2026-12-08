@@ -3,8 +3,8 @@
     "png": "s.png",
     "magic": "WAS1",
     "w": 512,
-    "h": 146,
-    "bytes": 186905,
+    "h": 138,
+    "bytes": 187034,
     "clips": 60,
     "groups": [
       "alarm",
@@ -31,306 +31,306 @@
     "f": {
       "alarm_1": [
         0,
-        3068
+        3024
       ],
       "alarm_2": [
-        3068,
-        3068
+        3024,
+        1728
       ],
       "alarm_3": [
-        6136,
-        3068
+        4752,
+        2376
       ],
       "chime_1": [
-        9204,
-        6092
+        7128,
+        6308
       ],
       "chime_2": [
-        15296,
-        6308
+        13436,
+        4968
       ],
       "chime_3": [
-        21604,
-        6308
+        18404,
+        5832
       ],
       "choice_1": [
-        27912,
+        24236,
         1340
       ],
       "choice_2": [
-        29252,
-        1340
+        25576,
+        648
       ],
       "choice_3": [
-        30592,
-        1340
+        26224,
+        1080
       ],
       "click_1": [
-        31932,
+        27304,
         1124
       ],
       "click_2": [
-        33056,
-        1124
+        28428,
+        648
       ],
       "click_3": [
-        34180,
-        1124
+        29076,
+        648
       ],
       "cool_1": [
-        35304,
-        4796
+        29724,
+        4536
       ],
       "cool_2": [
-        40100,
-        4796
+        34260,
+        4536
       ],
       "cool_3": [
-        44896,
-        4796
+        38796,
+        4536
       ],
       "dial_1": [
-        49692,
+        43332,
         2636
       ],
       "dial_2": [
-        52328,
-        2636
+        45968,
+        2160
       ],
       "dial_3": [
-        54964,
-        2636
+        48128,
+        2160
       ],
       "emp_1": [
-        57600,
-        3500
+        50288,
+        3888
       ],
       "emp_2": [
-        61100,
-        4364
+        54176,
+        3888
       ],
       "emp_3": [
-        65464,
-        3284
+        58064,
+        3888
       ],
       "film_1": [
-        68748,
+        61952,
         3932
       ],
       "film_2": [
-        72680,
-        3932
+        65884,
+        3024
       ],
       "film_3": [
-        76612,
-        3068
+        68908,
+        3024
       ],
       "forge_1": [
-        79680,
-        4796
-      ],
-      "forge_2": [
-        84476,
-        4580
-      ],
-      "forge_3": [
-        89056,
+        71932,
         4148
       ],
+      "forge_2": [
+        76080,
+        1512
+      ],
+      "forge_3": [
+        77592,
+        4968
+      ],
       "heart_1": [
-        93204,
+        82560,
         5660
       ],
       "heart_2": [
-        98864,
-        5660
+        88220,
+        5400
       ],
       "heart_3": [
-        104524,
-        5660
+        93620,
+        5400
       ],
       "hit_1": [
-        110184,
+        99020,
         3932
       ],
       "hit_2": [
-        114116,
-        3932
+        102952,
+        3672
       ],
       "hit_3": [
-        118048,
-        3932
+        106624,
+        3672
       ],
       "overheat_1": [
-        121980,
-        5876
-      ],
-      "overheat_2": [
-        127856,
-        5660
-      ],
-      "overheat_3": [
-        133516,
+        110296,
         6092
       ],
+      "overheat_2": [
+        116388,
+        5832
+      ],
+      "overheat_3": [
+        122220,
+        5832
+      ],
       "select_1": [
-        139608,
+        128052,
         1124
       ],
       "select_2": [
-        140732,
-        1124
+        129176,
+        648
       ],
       "select_3": [
-        141856,
-        1124
+        129824,
+        648
       ],
       "shot_1": [
-        142980,
-        4580
-      ],
-      "shot_2": [
-        147560,
-        2204
-      ],
-      "shot_3": [
-        149764,
+        130472,
         4148
       ],
+      "shot_2": [
+        134620,
+        4536
+      ],
+      "shot_3": [
+        139156,
+        4536
+      ],
       "snow_1": [
-        153912,
-        3716
+        143692,
+        3672
       ],
       "snow_2": [
-        157628,
-        3932
+        147364,
+        3672
       ],
       "snow_3": [
-        161560,
-        3932
+        151036,
+        3672
       ],
       "stamp_1": [
-        165492,
+        154708,
         5660
       ],
       "stamp_2": [
-        171152,
-        5660
+        160368,
+        5400
       ],
       "stamp_3": [
-        176812,
-        5660
+        165768,
+        3456
       ],
       "wood_crash_1": [
-        182472,
+        169224,
         5444
       ],
       "wood_crash_2": [
-        187916,
-        4580
+        174668,
+        5832
       ],
       "wood_crash_3": [
-        192496,
-        5228
+        180500,
+        7560
       ],
       "wood_hover_1": [
-        197724,
+        188060,
         908
       ],
       "wood_hover_2": [
-        198632,
-        908
+        188968,
+        648
       ],
       "wood_hover_3": [
-        199540,
-        908
+        189616,
+        648
       ],
       "wood_ok_1": [
-        200448,
+        190264,
         2636
       ],
       "wood_ok_2": [
-        203084,
-        2636
+        192900,
+        2160
       ],
       "wood_ok_3": [
-        205720,
-        2636
+        195060,
+        2160
       ],
       "wood_sp_1": [
-        208356,
+        197220,
         4364
       ],
       "wood_sp_2": [
-        212720,
-        4364
+        201584,
+        3888
       ],
       "wood_sp_3": [
-        217084,
-        4364
+        205472,
+        3888
       ]
     },
     "sha256": {
-      "alarm_1": "94d3934b2c9d67cbdcb7d3abd61291cf8c27878105b334044c9b352b3505f678",
-      "alarm_2": "a7acec9bb7a4c05258c693858c3226b8b8b4559f5e5fa5ff872eaee6bf53a333",
-      "alarm_3": "2b5cdca514f8a2903ef22e93dc64db23c63e1734f95fbae12441bbe33daca420",
-      "chime_1": "1ff89cc0d44288e6697e0b38c42841252fa65660247148b89e28a401c6f444b4",
-      "chime_2": "49bfb1de63dd5d7aa0bc74d73a3b5fd70c153de8fdaf150e4d5ed5084b88e337",
-      "chime_3": "11e00a428d1176b046c988125670961af13850ea33cabf0b1d07ca881bc873ac",
+      "alarm_1": "c6786812c710d64623c10623cdbeaec9870383e3521a665eef06e798e24eea89",
+      "alarm_2": "309086ffae9e015b2ae0535c5e2d3694be78798451859bbf7e2113a229292f57",
+      "alarm_3": "e5b350b5c36dd8c7815a6d867c7f3d6953e6ce82bc6a26b5d9feeea6639ce29e",
+      "chime_1": "49bfb1de63dd5d7aa0bc74d73a3b5fd70c153de8fdaf150e4d5ed5084b88e337",
+      "chime_2": "c44174ee2979073fc2b448fd789c140873836d2ab632c157e58c53bee60b3510",
+      "chime_3": "dd722d9e0f717953971cb8b93ee68a0b7b59795bbe3f0421784f8a179aeb86a5",
       "choice_1": "0a750688c73b8c6a28bff60a89e0c35e38d73ed5b65f8a2001864c138b501327",
-      "choice_2": "95124ac6fddf82eb26f74bf35543ceb375b732655da8bef072a7c8756c18430b",
-      "choice_3": "d0c658fb68db36969946b7447c1caffff9fb1053edba77e85163d0b43ebcd37c",
+      "choice_2": "66acda47def4339df31911d5f89f7931d6fad7789c5863a7a5b98559634b9318",
+      "choice_3": "6c22ba3e539c5ba5183e41c1f2cf4b77ca73f975e9fefebc69e7c7a2363c10a7",
       "click_1": "6d8b82a3a5c91273d5b60b0dcbd2b00d2aab0d144e973e199a2bb4962ce0cc2e",
-      "click_2": "2e8e50f6d5c4c42b5d53670386e617f002f8dd5980f187d5879745f846fe76b5",
-      "click_3": "0869441ce838ef31d2b45e1860401ce1bcaa017760c6e15c06c75389dcb057b6",
-      "cool_1": "9609fb194c122939bd8556d28d77ec9b8408f6868da652953b3d0d94d659d140",
-      "cool_2": "14fd5e05fcee8f7ad200ef93d2434ecc51df75b734f14e70613f1fd380ac7593",
-      "cool_3": "8f22d1d9b0f63858a77c8b6ab19449859ed351538e466338e001a0506fe549e8",
+      "click_2": "9ef04c3aa14caa11dacfb6a14264262dca998f9ce0f896797eb9d6db67779e1e",
+      "click_3": "ec70c119e1fbe6d876cd134aa1dbf6ae8e21de2ee45a5b5493031c91a44d55f6",
+      "cool_1": "f68b65f911e93077389b35d45955ec0946999bd0d0de940cc330f59e22ee5995",
+      "cool_2": "a373d4a03cd7949d6ddaa3756d8b95e054cf343024758485899e5b8357345e1f",
+      "cool_3": "8ce020d1bf4bc84c30479b5dfa5e653addbfb7ed00b75990cb862577dbe7215c",
       "dial_1": "a5ab8411834e435c4b0781360335fb673dd711140c0df809d7135e3140a77a7d",
-      "dial_2": "0376a959a07745ee000fc024057cb83331deea071234fb835a1f317c27bd97a0",
-      "dial_3": "b85bd03c4f5ed82e6e84155382e018788e241c3e33d6083175acb95aec266910",
-      "emp_1": "1601d434507af1ef679df8cb01130ee8cdd036c08b127508eb50c59f656d9c02",
-      "emp_2": "43a9d5f88c24475a11221aa6615f5a28ae996efa366ff318d71a5b33f4328b30",
-      "emp_3": "aa7096d23e158688e4186eb16ae2fcc4c38cd0aef6831999ee6c38e31e9115db",
+      "dial_2": "4bbf8478e48f63013119857edbf73ce518e563ce162e8e9e7db1089607a6a30e",
+      "dial_3": "a3b305dd207dbf97c6f2bec54e5cd0eccc99330e196b1fffb86bd7555a1703a8",
+      "emp_1": "814ea63506af4e0cef02e430571678424b03b4795a7e35e25807b7a6df171c1f",
+      "emp_2": "93ca54f46b95ab177d7b6a7decfa04c859939cd05d647275afe386e4d47cf61a",
+      "emp_3": "28cf8bc36a7c8697e2767a57b386c61ec78814ddf4156bd6c6233bafd1c4658b",
       "film_1": "bd8a1a5e6233d2026abd8051a2f15523538c97885f27a3a6f73f34f875c0ba7b",
-      "film_2": "4b3a9ae8e05c609e9cfe0c13d7f8e4ab2b79507f2730366ebd8a9fdbb0110aa9",
-      "film_3": "552d506cd97d408a5cfbab665b656eaa069a622b0faeae6e875d7dbeeb8c000d",
-      "forge_1": "2961c7e4c22ce5735a726e3d0510c59ebc188dd90811af685e1054ccdddc4c95",
-      "forge_2": "401f2764b857a2b13e6c46e912134a47030b16b64844fa3f9ad28200a59eeb2f",
-      "forge_3": "522a4ae03c93705def028db02d2335088e08dacf068d229487d631d4d9c4db11",
+      "film_2": "1c74d588b1fe644857c842d19cb49abc2c2546389bf62b872cde0e3940c794b9",
+      "film_3": "95265c03ca603ef60dcf2be81ba9b47730277b28531532074ef213db63f62be7",
+      "forge_1": "522a4ae03c93705def028db02d2335088e08dacf068d229487d631d4d9c4db11",
+      "forge_2": "59b0bd8b7c8cd527177dbf32e3d5df9adced30d79b6daf4da6840494050f0796",
+      "forge_3": "9c70612c2b246aba4e3b573522b4caefe3ea0686cd00679c4c1fd7668e407268",
       "heart_1": "6e5e80243262995c233f5e56b70130c6c51f778395521cf9e12a20697e4f619e",
-      "heart_2": "db9810b059829b11e947da431cc708c6c62c7a940516fd5b45916df27ce0b721",
-      "heart_3": "3675f7174b29993e8f2107a5c48df11245d8cdfebc8419a8bca2f072c6de956e",
+      "heart_2": "6534a18848fb6f3275ce97e322dba2a3f2b5c6cf8d30bc7af2228b212124b5f5",
+      "heart_3": "6f060f92ccc1bf3cc2c6a6d7952aff4dd03f86ad127c34caad055c749f2e63b9",
       "hit_1": "15db97304f5aaa713efcc0ee4d6ec26e471adb892379de0ea9e7045daf0fc043",
-      "hit_2": "a39b6968ee1c1ea17009d604d7d41eb6f670af392b7d99d606f2e5feee1e0a59",
-      "hit_3": "9e5a28b4b661a6d5b3f984d9d3b2c8eee5d98da31bb81465f654ae206e9f787a",
-      "overheat_1": "e3f134b993da3c943e2343e326851a56d2aa171915ac25cd4f4ba374cb1403f5",
-      "overheat_2": "a4071b1fb44b8a4fbc2881e4f3bdf48097d4fe321a08e6c9130c14b388f4a5c9",
-      "overheat_3": "d2a518b487731cae875ef48af18eeb9c6e44ebae5828cdd019bece362f0ed0c4",
+      "hit_2": "434d2644101feeb86fe649b32d68eef659178d7ebb5625ec4ecd40422c9f6a9a",
+      "hit_3": "893cc349d15506dd2919a7a2c89bac6606c7c013479190c9cc61c273b9c2877d",
+      "overheat_1": "d2a518b487731cae875ef48af18eeb9c6e44ebae5828cdd019bece362f0ed0c4",
+      "overheat_2": "73e59bfa3da8db01253a34505ff4fea989f686e008f9d8e6fea408a1b2fa2dba",
+      "overheat_3": "09014064e312fec169c8c00d56bd9005a6f7222e25a1ce62ddd51afd820bdc96",
       "select_1": "416ac746e20f327eddde83caf9eb79395fe0f9102880f2fc2271e512464e5e11",
-      "select_2": "0fc2635bbf31754275a84aa34e393786cc0d3d64eaf100e3cce70a9597f81768",
-      "select_3": "89e376329b60a04d93df823c60b9e54054f5b4e1e3ff7d728a809cbbd7fe6a28",
-      "shot_1": "89cbe132ff938b15725699764c4c672b79172c16bb517e44615e0f7c2f6f34f4",
-      "shot_2": "6f67e38ec6f990980894386c83f56b2fa0c16c88ae0a0e8b48a21ec54439f573",
-      "shot_3": "7fa09f06764c0ae90ec418508a1d61644e79db086eea110085571f168a38bb8c",
-      "snow_1": "473c4fbfbc5d00f938c6232979a93ff19745b428ac401fe211d991a3ba642eed",
-      "snow_2": "1ec3a9366169cb074b5d43269d801299bc5a06bc954b27f7626a58142d475701",
-      "snow_3": "b83a8803827752fd06d01fb41f301c70914173c341255eecdbfc7310565fdeae",
+      "select_2": "6f226463d48a7c794eeb34efe0fdd624d851d4de17c4386f2b28b552cebece57",
+      "select_3": "402294836e33b3c0d4ba8b39525cf2aed94f09230791af9d3a28e7b1cd52c091",
+      "shot_1": "7fa09f06764c0ae90ec418508a1d61644e79db086eea110085571f168a38bb8c",
+      "shot_2": "994299084f2f12b7d9aff0d6c262a0e9fb727fd283c82f248d164ad1d72a9cde",
+      "shot_3": "be6716d0d435d895b583e8d66f386ba63c7af6b21e896b4ede9be78a65248e36",
+      "snow_1": "576ad2690b019ee37328a521be68b085169658c4a3818429abf0d48e363ed095",
+      "snow_2": "618812823b53411d383f177b207fc16387a0f039f867cc4c63ca783bf71abb7d",
+      "snow_3": "24eaeafd758971ff5ebae61f610c189dde005b12defac4b6902e6a3f07d06155",
       "stamp_1": "ab134ad48c46b50ae0acb79642d70f3d2d376d08a498ab8e0ed58a132d279cce",
-      "stamp_2": "c2e21cc7019e8d1f5d53a2052b2ffe36b804d52572357e57b047d240f95c42af",
-      "stamp_3": "8fdf9f5c6e3dc61a9fdb101f88d263d5184ff861d536697bdcf4c09302648f5c",
+      "stamp_2": "29a5aee655ece82ada5ff9ff1b58d40d9801cae30203a15ea8ea9865fab305ec",
+      "stamp_3": "d5621131668fa9f801a04b18f96f9a801d1236b9be1bfa7284c1bcd0b47ddb64",
       "wood_crash_1": "2a7193032e0322a326a315f456ee8aad94eda3a5e02137424b1e56d2dcb36e41",
-      "wood_crash_2": "bc566931c3bc891d44c018e5895241feb4321e7f0885844d7204d0ae1c57ebbb",
-      "wood_crash_3": "0836901c2752f6924a6ae839a2714aac31bb4d9717bb4d754200c3585cf12428",
+      "wood_crash_2": "ca16c83b51829bd6205bbba934b07214f6f707962d8511021555aea506977b12",
+      "wood_crash_3": "d1fb0239a02ac5ee96250ddacc1ac121e01a08493333d6c9e0ab3ac61966eb59",
       "wood_hover_1": "728f2811340acb1a629ffc2a246101123bd7f4ff828e6405d9167dfc76276eea",
-      "wood_hover_2": "e3ddcda8279f00e07b67a33f1193fcc2be77beb325f0810389182d2d502abb7e",
-      "wood_hover_3": "22d73be9a0419f59e6bd97d30fbcb9a61e7370cdcf74c775a6cc8842c3512d7e",
+      "wood_hover_2": "ce25f90ff314ccd56f2f28443c9fd5e2c52ff82ed09703d1a46195bf7e80ddcb",
+      "wood_hover_3": "35a516723d0057b31151f050331d2705bf4ac6c07be7f70572d1c9b370402676",
       "wood_ok_1": "ca27e96df0e3449a341125bd716985e377b928bc1a96c3f53e7714374024a4e7",
-      "wood_ok_2": "ab02add1b35ea84bcf1055c27e36a894906a4cf7bb991603e418eef518ae89a5",
-      "wood_ok_3": "00fc69ae3a56a71648a0f4fa921cc2b8f9d35d0c3a44b5593479d93f28a5efce",
+      "wood_ok_2": "926a617aeb44bd03667f8ac8e200f2a0df7cc34d47458b984fc39234da56d239",
+      "wood_ok_3": "6555942d8423b3db48ea74f40419167513f9b093ca4382109431874e975919ef",
       "wood_sp_1": "1bb6ae81785caba8d13a4e35408ca6fb1a8266592b9573891f28941f35446da9",
-      "wood_sp_2": "13a1879a70106b91d1e221525035cc1643487282dd22eaf18d01526422a5a453",
-      "wood_sp_3": "d75f1e2066c7b5350b395d5ff355946b7658f4799e2fe9ede699c6358ef6fb6a"
+      "wood_sp_2": "6fd8a9cf75fd8d5c9996c4d95068e5838679f9e6a9f9825e0e4cd0b6ac1d85f4",
+      "wood_sp_3": "507e7d255923a85679195399a1a512e66969d2b28ebe806a8fd4fdd3218f636b"
     }
   },
   "bgm": {
